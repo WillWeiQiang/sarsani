@@ -1,0 +1,22 @@
+Package: sarsani
+Title: Correcting SAR Inference for Rho-Estimation Uncertainty
+Version: 0.2.0
+Authors@R: person("Author", "Name", email = "author@university.edu",
+                  role = c("aut", "cre"))
+Description: The standard two-step procedure in spatial autoregressive
+    (SAR) models understates standard errors for beta because it ignores
+    the estimation uncertainty in rho. This package provides VIF and SANI
+    corrections. The VIF correction is instant but captures only 38-52%
+    of the true adjustment. The SANI correction uses semi-analytical
+    numerical integration to achieve near-exact calibration.
+License: MIT + file LICENSE
+Encoding: UTF-8
+Depends: R (>= 3.5.0)
+Imports: 
+    Matrix,
+    stats
+Suggests:
+    spatialreg,
+    spdep,
+    testthat
+RoxygenNote: 7.3.2

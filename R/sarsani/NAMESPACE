@@ -1,0 +1,7 @@
+export(rho_test)
+export(rho_test_all)
+export(vif_correction)
+export(correct_sar)
+export(make_rook_W)
+importFrom(stats, dt, pt, optim, optimize, rnorm, pnorm)
+importFrom(Matrix, Matrix, sparseMatrix)
