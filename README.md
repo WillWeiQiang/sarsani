@@ -282,22 +282,6 @@ The simulation results described in the accompanying working paper can be replic
 
 ---
 
-## Citation
-
-If you use this package, please cite:
-
-```bibtex
-@unpublished{qiang2026sarsani,
-  title={Finite-sample variance inflation from plug-in estimation 
-         in spatial autoregressive models},
-  author={Qiang, Wei},
-  year={2026},
-  note={Working paper}
-}
-```
-
----
-
 ## License
 
 MIT — see [LICENSE](LICENSE).
